@@ -1,0 +1,5 @@
+2025-11-15T14:22:37Z 10.23.5.77 horizontal scan detected, 842 packets sent
+
+2025-11-15T14:35:12Z 172.16.4.11 password guessing to ip 10.8.9.12, 129 packets sent
+
+2025-11-15T16:04:10Z 192.0.2.15 denial of service (TCP SYN flood) targeting 192.0.2.10, 45000 packets observed over 60s
